@@ -1,5 +1,5 @@
 # devops_scripts
-Some basic devops scripts ranging from automation to installations.
+Some basic devops scripts ranging from automation to installations..
 
 I know the pain of repeated things so I wondered why not create scripts for automating my work and then I started creating bash scripts.
 
